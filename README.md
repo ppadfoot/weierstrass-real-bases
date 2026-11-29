@@ -1,5 +1,7 @@
 # Hausdorff dimension of Weierstrass cosine graphs for real bases
 
+Contact email: <yuzhakovtimofei@gmail.com>
+
 **Timofei Iuzhakov** · Manuscript version **1.1.0** · 20 November 2026
 
 [Article and abstract](https://ppadfoot.github.io/weierstrass-real-bases/) · [Archived preprint (DOI 10.5281/zenodo.24395193)](https://doi.org/10.5281/zenodo.24395193) · [Read the paper (PDF)](iuzhakov-weierstrass-real-bases.pdf) · [LaTeX source](iuzhakov-weierstrass-real-bases.tex) · [Lean 4 proof](formalization/Weierstrass/MainTheorem.lean) · [Download the formalization (ZIP)](https://github.com/ppadfoot/weierstrass-real-bases/releases/download/v1.1.0/weierstrass-lean.zip) · [BibTeX](CITATION.bib)
