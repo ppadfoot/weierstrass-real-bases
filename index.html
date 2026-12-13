@@ -11,6 +11,11 @@
   <meta property="og:title" content="Hausdorff dimension of Weierstrass cosine graphs for real bases | Timofei Iuzhakov">
   <meta property="og:description" content="The graph dimension of the classical Weierstrass function for every real base b &gt; 1, with arbitrary prescribed phases. Includes a Lean 4 proof.">
   <meta property="og:type" content="article">
+  <meta property="og:image" content="https://ppadfoot.github.io/weierstrass-real-bases/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Weierstrass cosine graphs · Cosine graph on [0, 1] · b = 3, λ = 0.62, 7 terms">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="paper.css">
   <link rel="sitemap" type="application/xml" href="sitemap.xml">
   <meta name="citation_title" content="Hausdorff dimension of Weierstrass cosine graphs for real bases">
@@ -32,11 +37,14 @@
   "url": "https://ppadfoot.github.io/weierstrass-real-bases/",
   "author": {
     "@type": "Person",
-    "@id": "https://ppadfoot.github.io/weierstrass-real-bases/papers/#author",
+    "@id": "https://ppadfoot.github.io/#author",
     "name": "Timofei Iuzhakov",
     "givenName": "Timofei",
     "familyName": "Iuzhakov",
-    "url": "https://ppadfoot.github.io/weierstrass-real-bases/papers/"
+    "url": "https://ppadfoot.github.io/",
+    "sameAs": [
+      "https://github.com/ppadfoot"
+    ]
   },
   "datePublished": "2026-11-20",
   "version": "1.1.0",
@@ -62,23 +70,34 @@
     "@type": "MediaObject",
     "contentUrl": "https://ppadfoot.github.io/weierstrass-real-bases/iuzhakov-weierstrass-real-bases.pdf",
     "encodingFormat": "application/pdf"
+  },
+  "abstract": "For real b > 1 and 1/b < λ < 1, the conjectured Hausdorff dimension of the graph of the classical Weierstrass function W(x) = ∑_{j≥0} λ^j cos(2π b^j x) is 2 + log(λ)/log(b). We give a proof for every real base, formalized and checked in Lean 4. The argument also gives this dimension for the graph with any prescribed sequence of phase offsets and for its natural measure on each bounded interval of positive length. The lower bound is reduced to an estimate for small increments of a two-sided series. At transcendental bases the associated phases are independent under Haar measure. At algebraic bases the proof uses either the finite number of predecessors in the phase group or a contracting conjugate. In the latter case reciprocal changes of base and transverse differentiation propagate the increment estimate between amplitudes.",
+  "image": "https://ppadfoot.github.io/weierstrass-real-bases/preview.png",
+  "isPartOf": {
+    "@type": "CollectionPage",
+    "@id": "https://ppadfoot.github.io/weierstrass-real-bases/papers/",
+    "url": "https://ppadfoot.github.io/weierstrass-real-bases/papers/",
+    "name": "Fractal geometry preprints by Timofei Iuzhakov"
   }
 }
   </script>
 </head>
 <body>
-<header class="mast"><a href="https://ppadfoot.github.io/weierstrass-real-bases/papers/">Timofei Iuzhakov</a><a href="https://ppadfoot.github.io/weierstrass-real-bases/papers/">All four papers ↗</a></header>
+<header class="mast"><a href="https://ppadfoot.github.io/">Timofei Iuzhakov</a><a href="https://ppadfoot.github.io/weierstrass-real-bases/papers/">All four papers ↗</a></header>
 <main>
 <article>
   <div class="paperhead">
     <div>
       <p class="kicker">Fractal geometry · Preprint 1.1.0</p>
       <h1>Hausdorff dimension of Weierstrass cosine graphs for real bases</h1>
-      <p class="byline"><a href="https://ppadfoot.github.io/weierstrass-real-bases/papers/">Timofei Iuzhakov</a></p>
+      <p class="byline"><a href="https://ppadfoot.github.io/">Timofei Iuzhakov</a></p>
       <p class="date"><time datetime="2026-11-20">20 November 2026</time></p>
     </div>
-    <figure><img src="curve.svg" alt="Weierstrass cosine series, a finite sum with zero phases"><figcaption>Cosine graph on [0, 1] · b = 3, λ = 0.62, 7 terms</figcaption></figure>
   </div>
+  <section class="abstract" aria-labelledby="abstract-title">
+    <h2 id="abstract-title">Abstract</h2>
+    <p>For real b &gt; 1 and 1/b &lt; λ &lt; 1, the conjectured Hausdorff dimension of the graph of the classical Weierstrass function W(x) = ∑_{j≥0} λ^j cos(2π b^j x) is 2 + log(λ)/log(b). We give a proof for every real base, formalized and checked in Lean 4. The argument also gives this dimension for the graph with any prescribed sequence of phase offsets and for its natural measure on each bounded interval of positive length. The lower bound is reduced to an estimate for small increments of a two-sided series. At transcendental bases the associated phases are independent under Haar measure. At algebraic bases the proof uses either the finite number of predecessors in the phase group or a contracting conjugate. In the latter case reciprocal changes of base and transverse differentiation propagate the increment estimate between amplitudes.</p>
+  </section>
   <nav aria-label="Paper and citation">
     <a class="pdf" href="iuzhakov-weierstrass-real-bases.pdf">Read PDF ↓</a>
     <a href="https://doi.org/10.5281/zenodo.24395193">Zenodo</a>
@@ -88,9 +107,11 @@
     <a href="CITATION.cff">CITATION.cff</a>
   </nav>
   <div class="prose">
-    <h2>Abstract</h2>
+    <h2>The cosine graph and its natural measure</h2>
     <p>For the classical Weierstrass function, the problem is to determine the Hausdorff dimension of the graph of a sum of cosines. Let <i>b</i> &gt; 1, 1/<i>b</i> &lt; λ &lt; 1 and fix any sequence of phases θ<sub>n</sub>. Theorem 1.1 gives the following formula on every interval <i>I</i> of positive length.</p>
-<div class="formula"><div>W(x) = ∑<sub>n≥0</sub> λ<sup>n</sup> cos(2π(b<sup>n</sup>x + θ<sub>n</sub>))</div><div>dim<sub>H</sub> graph<sub>I</sub> W = 2 + log(λ)/log(b).</div></div>
+<div class="formula"><div>W(x) = ∑<sub>n≥0</sub> λⁿ cos(2π(bⁿ x + θₙ))</div>
+  <div>dim<sub>H</sub> graph<sub>I</sub> W = 2 + log(λ)/log(b).</div></div>
+    <figure><img src="curve.svg" alt="Weierstrass cosine series, a finite sum with zero phases"><figcaption>Cosine graph on [0, 1] · b = 3, λ = 0.62, 7 terms</figcaption></figure>
 <p>On bounded intervals, the image of normalized length under <i>x</i> ↦ (<i>x</i>, <i>W</i>(<i>x</i>)) is exact dimensional with this same exponent. The proof reduces the lower bound to the probability of small increments in a two-sided series. It uses independence under Haar measure for transcendental bases and either a finite set of predecessors or a contracting conjugate for algebraic bases.</p>
 <h2>What changes when the base is not an integer?</h2>
 <p>Mandelbrot’s Weierstrass dimension conjecture concerns the case in which all phases vanish. <a href="https://arxiv.org/abs/1505.03986">Shen’s theorem</a> gives the formula for integer bases. For general real bases, <a href="https://doi.org/10.1090/S0002-9939-98-04387-1">Hunt’s random-phase theorem</a> treats almost every sequence of phases. This paper treats each prescribed sequence, including the zero sequence at a base such as 3/2.</p>
@@ -102,10 +123,10 @@
     <p>Iuzhakov, Timofei (2026). <cite>Hausdorff dimension of Weierstrass cosine graphs for real bases</cite>. Preprint, version 1.1.0. Zenodo. <a href="https://doi.org/10.5281/zenodo.24395193">https://doi.org/10.5281/zenodo.24395193</a> <a href="https://github.com/ppadfoot/weierstrass-real-bases#verify-the-zenodo-preprint">Verify files</a></p>
   </div>
 </article>
-<aside aria-label="Companion papers"><h2>Related papers</h2><ul><li><a href="https://ppadfoot.github.io/takagi-real-bases/">Hausdorff dimension of Takagi graphs for real bases</a></li>
-<li><a href="https://ppadfoot.github.io/complex-weierstrass-real-bases/">Hausdorff dimensions of complex Weierstrass curves and their graphs for real bases</a></li>
-<li><a href="https://ppadfoot.github.io/riemann-curve-dimension/">Hausdorff dimensions of the complex Riemann curve and its graphs</a></li></ul></aside>
+<aside aria-label="Companion papers"><h2>Related papers</h2><ul><li><a href="https://ppadfoot.github.io/takagi-real-bases/">Hausdorff dimension of Takagi graphs for real bases</a> · <a href="https://doi.org/10.5281/zenodo.24990650">DOI 10.5281/zenodo.24990650</a></li>
+<li><a href="https://ppadfoot.github.io/complex-weierstrass-real-bases/">Hausdorff dimensions of complex Weierstrass curves and their graphs for real bases</a> · <a href="https://doi.org/10.5281/zenodo.25134079">DOI 10.5281/zenodo.25134079</a></li>
+<li><a href="https://ppadfoot.github.io/riemann-curve-dimension/">Hausdorff dimensions of the complex Riemann curve and its graphs</a> · <a href="https://doi.org/10.5281/zenodo.25130248">DOI 10.5281/zenodo.25130248</a></li></ul></aside>
 </main>
-<footer><a href="https://ppadfoot.github.io/weierstrass-real-bases/papers/">Timofei Iuzhakov · Fractal geometry</a><a href="mailto:yuzhakovtimofei@gmail.com">Contact the author</a><a href="sitemap.xml">Sitemap</a></footer>
+<footer><a href="https://ppadfoot.github.io/">Timofei Iuzhakov · Fractal geometry</a><a href="mailto:yuzhakovtimofei@gmail.com">Contact the author</a><a href="sitemap.xml">Sitemap</a></footer>
 </body>
 </html>

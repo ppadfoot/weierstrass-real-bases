@@ -4,7 +4,7 @@ Contact email: <yuzhakovtimofei@gmail.com>
 
 **Timofei Iuzhakov** · Manuscript version **1.1.0** · 20 November 2026
 
-[Article and abstract](https://ppadfoot.github.io/weierstrass-real-bases/) · [Archived preprint (DOI 10.5281/zenodo.24395193)](https://doi.org/10.5281/zenodo.24395193) · [Read the paper (PDF)](iuzhakov-weierstrass-real-bases.pdf) · [LaTeX source](iuzhakov-weierstrass-real-bases.tex) · [Lean 4 proof](formalization/Weierstrass/MainTheorem.lean) · [Download the formalization (ZIP)](https://github.com/ppadfoot/weierstrass-real-bases/releases/download/v1.1.0/weierstrass-lean.zip) · [BibTeX](CITATION.bib) · [All four papers on fractal geometry](https://ppadfoot.github.io/weierstrass-real-bases/papers/)
+[Article and abstract](https://ppadfoot.github.io/weierstrass-real-bases/) · [Archived preprint (DOI 10.5281/zenodo.24395193)](https://doi.org/10.5281/zenodo.24395193) · [Read the paper (PDF)](iuzhakov-weierstrass-real-bases.pdf) · [LaTeX source](iuzhakov-weierstrass-real-bases.tex) · [Lean 4 proof](formalization/Weierstrass/MainTheorem.lean) · [Download the formalization (ZIP)](https://github.com/ppadfoot/weierstrass-real-bases/releases/download/v1.1.0/weierstrass-lean.zip) · [BibTeX](CITATION.bib) · [Author website](https://ppadfoot.github.io/) · [All four papers on fractal geometry](https://ppadfoot.github.io/weierstrass-real-bases/papers/)
 
 This paper addresses the **Hausdorff dimension of the graph of the classical Weierstrass function** for real, possibly non-integer bases. In the zero-phase case the function is the cosine series
 
@@ -39,7 +39,7 @@ The lower bound is the main difficulty. The argument estimates how much time a r
 
 ### Where has the prescribed-phase theorem been used?
 
-[Robert Małysz](https://arxiv.org/abs/2612.03757) applies the theorem in Proposition 6.3 on fractal interpolation surfaces. [Peizhi Liu](https://arxiv.org/abs/2612.15169) discusses the arithmetic division by base and the conditional law in Appendix B in a study of more general Weierstrass-type functions.
+[Robert Małysz](https://arxiv.org/abs/2612.03757) applies the theorem in Proposition 6.3 on fractal interpolation surfaces. [Peizhi Liu](https://arxiv.org/abs/2612.15169) credits the arithmetic split by base and uses the conditional law of the past from Appendix B of this paper in Section 5 of his study of Weierstrass-type functions.
 
 ## Lean 4 formalization
 
