@@ -4,7 +4,7 @@ Contact email: <yuzhakovtimofei@gmail.com>
 
 **Timofei Iuzhakov** · Manuscript version **1.1.0** · 20 November 2026
 
-[Article and abstract](https://ppadfoot.github.io/weierstrass-real-bases/) · [Archived preprint (DOI 10.5281/zenodo.24395193)](https://doi.org/10.5281/zenodo.24395193) · [Read the paper (PDF)](iuzhakov-weierstrass-real-bases.pdf) · [LaTeX source](iuzhakov-weierstrass-real-bases.tex) · [Lean 4 proof](formalization/Weierstrass/MainTheorem.lean) · [Download the formalization (ZIP)](https://github.com/ppadfoot/weierstrass-real-bases/releases/download/v1.1.0/weierstrass-lean.zip) · [BibTeX](CITATION.bib)
+[Article and abstract](https://ppadfoot.github.io/weierstrass-real-bases/) · [Archived preprint (DOI 10.5281/zenodo.24395193)](https://doi.org/10.5281/zenodo.24395193) · [Read the paper (PDF)](iuzhakov-weierstrass-real-bases.pdf) · [LaTeX source](iuzhakov-weierstrass-real-bases.tex) · [Lean 4 proof](formalization/Weierstrass/MainTheorem.lean) · [Download the formalization (ZIP)](https://github.com/ppadfoot/weierstrass-real-bases/releases/download/v1.1.0/weierstrass-lean.zip) · [BibTeX](CITATION.bib) · [All four papers on fractal geometry](https://ppadfoot.github.io/weierstrass-real-bases/papers/)
 
 This paper addresses the **Hausdorff dimension of the graph of the classical Weierstrass function** for real, possibly non-integer bases. In the zero-phase case the function is the cosine series
 
@@ -15,7 +15,15 @@ $$
 
 Theorem 1.1, formally verified in Lean 4, proves that the Hausdorff dimension of its graph on every interval of positive length is $2+\log(\lambda)/\log(b)$ for every real base $b>1$, including non-integer bases. The theorem also allows an arbitrary fixed sequence of phases inside the cosines. On every bounded interval of positive length it gives the same dimension for the natural graph measure, obtained by mapping uniform input on the interval to the graph.
 
-**Companion paper.** In *Hausdorff dimension of Takagi graphs for real bases*, Timofei Iuzhakov studies the same series with a periodic tent wave in place of the cosine. For every real base $b>1$, every amplitude $0<\lambda<1$ and every prescribed phase sequence, Theorem A gives the graph dimension $\max\{1,2+\log_b\lambda\}$ on every interval of positive length. For nonconstant continuous piecewise linear profiles with finitely many pieces per period and $b\lambda>1$, Theorem B shows that varying the phases gives either a single dimension $D=2+\log_b\lambda$ or the entire interval $[1,D]$. [Takagi preprint on Zenodo (DOI 10.5281/zenodo.24990650)](https://doi.org/10.5281/zenodo.24990650) · [Takagi repository and Lean 4 proofs](https://github.com/ppadfoot/takagi-real-bases)
+## Related dimension problems
+
+The cosine graph is one of four related objects. The other papers study what changes when the profile, the target space or the frequencies change.
+
+- [Hausdorff dimension of Takagi graphs for real bases](https://ppadfoot.github.io/takagi-real-bases/) · [GitHub](https://github.com/ppadfoot/takagi-real-bases) · [DOI 10.5281/zenodo.24990650](https://doi.org/10.5281/zenodo.24990650)
+- [Hausdorff dimensions of complex Weierstrass curves and their graphs for real bases](https://ppadfoot.github.io/complex-weierstrass-real-bases/) · [GitHub](https://github.com/ppadfoot/complex-weierstrass-real-bases) · [DOI 10.5281/zenodo.25134079](https://doi.org/10.5281/zenodo.25134079)
+- [Hausdorff dimensions of the complex Riemann curve and its graphs](https://ppadfoot.github.io/riemann-curve-dimension/) · [GitHub](https://github.com/ppadfoot/riemann-curve-dimension) · [DOI 10.5281/zenodo.25130248](https://doi.org/10.5281/zenodo.25130248)
+
+The Takagi paper replaces the cosine by a tent wave and classifies the possible dimensions for polygonal profiles. The complex Weierstrass paper separates the planar image from the graph in three dimensions. The Riemann paper replaces geometric frequencies by squares and obtains the dimensions $4/3$ for the image and $5/4$ for scalar graphs.
 
 ## The Weierstrass dimension conjecture
 
@@ -28,6 +36,10 @@ Weixiao Shen proved the formula for every integer base $b\ge 2$ and every $1/b<\
 For integer bases, Ledrappier related the dimension of the natural graph measure to the distribution of slopes. Ruan and Zhang proved the graph dimension formula for integer $b\ge7$ when every term has the same phase $\theta$. Ren and Shen’s Corollary 1.1 gives the formula for every integer $b\ge2$ and every such $\theta$. The preprint linked above considers a prescribed sequence $\theta_j$ that may vary from term to term. [Ren and Shen, Corollary 1.1](https://doi.org/10.1007/s00222-021-01060-2) · [Ledrappier](https://doi.org/10.1090/conm/135/1185095) · [Ruan and Zhang, Theorem 1.1](https://www.global-sci.com/ata/article/view/8206)
 
 The lower bound is the main difficulty. The argument estimates how much time a rescaled two-sided increment spends near zero. It uses independence of the phases under Haar measure at transcendental bases, and either the finite number of possible predecessor phases or a contracting conjugate at algebraic bases.
+
+### Where has the prescribed-phase theorem been used?
+
+[Robert Małysz](https://arxiv.org/abs/2612.03757) applies the theorem in Proposition 6.3 on fractal interpolation surfaces. [Peizhi Liu](https://arxiv.org/abs/2612.15169) discusses the arithmetic division by base and the conditional law in Appendix B in a study of more general Weierstrass-type functions.
 
 ## Lean 4 formalization
 
@@ -46,8 +58,6 @@ The final check verifies the main theorem and reports its transitive axioms as `
 ## Version history
 
 Version 1.0.2 clarified the order of limits in Section 6 and the normalization in Section 5. Version 1.0.1 expanded the historical references and added open copies of cited papers. The author used GPT (OpenAI) and Claude (Anthropic) to test conjectures, derive and check formulas, draft arguments and develop the Lean formalization. [Version 1.0.2 on GitHub](https://github.com/ppadfoot/weierstrass-real-bases/releases/tag/v1.0.2) · [Version 1.0.2 on Zenodo](https://doi.org/10.5281/zenodo.24379076)
-
-To find this preprint by subject on GitHub, search repositories for [Weierstrass non-integer dimension](https://github.com/search?q=Weierstrass+non-integer+dimension&type=repositories). The same [public repository search in JSON](https://api.github.com/search/repositories?q=Weierstrass+non-integer+dimension) gives the repository URL for readers using a search assistant.
 
 ## Verify the Zenodo preprint
 
